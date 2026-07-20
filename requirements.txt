@@ -1,8 +1,8 @@
 tensorflow
 keras
+opencv-python
 numpy
 matplotlib
-opencv-python
 Pillow
 scikit-learn
 jupyter

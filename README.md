@@ -1,12 +1,17 @@
-# Face Classification using CNN
+# 🎭 Celebrity Face Classification using CNN
 
-A Deep Learning project that classifies celebrity faces using a Convolutional Neural Network (CNN).
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CNN-Deep%20Learning-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Image-Classification-success?style=for-the-badge"/>
+</p>
 
-## 📌 Overview
+## 🚀 Deep Learning Based Celebrity Face Classification
 
-This project recognizes celebrity faces using a CNN trained on a custom dataset.
-
-### Classes
+A CNN model that classifies celebrity face images into three categories:
 - Samantha
 - Thalapathy Vijay
 - Trisha
@@ -15,19 +20,16 @@ This project recognizes celebrity faces using a CNN trained on a custom dataset.
 
 ## ✨ Features
 
-- CNN-based image classification
-- Custom dataset training
-- Model evaluation
-- Saved trained model (`Face_Classification.h5`)
-- TensorFlow/Keras implementation
-
----
+- CNN Architecture
+- Image Classification
+- TensorFlow & Keras
+- OpenCV Image Processing
+- Saved Model (.h5)
+- Custom Dataset
 
 ## 📂 Project Structure
 
 ```text
-CNN-Face-Classification/
-│
 ├── Train Data/
 ├── Test Data/
 ├── Evalu Data/
@@ -39,63 +41,32 @@ CNN-Face-Classification/
 └── LICENSE
 ```
 
----
-
 ## 🛠 Technologies
 
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- OpenCV
-- Pillow
-- Matplotlib
-- Scikit-learn
+Python • TensorFlow • Keras • OpenCV • NumPy • Matplotlib • Pillow • Scikit-learn
 
----
-
-## 🚀 Installation
+## ⚙️ Installation
 
 ```bash
-git clone https://github.com/yourusername/CNN-Face-Classification.git
-cd CNN-Face-Classification
+git clone https://github.com/yourusername/celebrity-face-classification-cnn.git
+cd celebrity-face-classification-cnn
 pip install -r requirements.txt
 ```
 
----
+## ▶️ Run
 
-## ▶️ Training
-
-Open and run:
-
-```text
-Face_Detect_model.ipynb
-```
-
----
-
-## 🔮 Prediction
-
-```python
-from tensorflow.keras.models import load_model
-
-model = load_model("Face_Classification.h5")
-```
-
----
+Open `Face_Detect_model.ipynb` and execute all cells.
 
 ## 📈 Future Improvements
 
-- Transfer Learning (EfficientNet/MobileNet)
+- Data Augmentation
+- Transfer Learning
 - Flask Web App
-- Better dataset
-- Data augmentation
-- Deployment
-
----
+- Streamlit Deployment
+- Mobile Deployment
 
 ## 👨‍💻 Author
 
 **Tharun Shree**
 
-Aspiring Data Scientist | AI Engineer
+⭐ If you like this project, give it a Star!

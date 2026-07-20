@@ -4,7 +4,6 @@ tensorflow
 keras
 computer-vision
 image-classification
-face-recognition
-python
 opencv
-machine-learning
+python
+face-recognition
